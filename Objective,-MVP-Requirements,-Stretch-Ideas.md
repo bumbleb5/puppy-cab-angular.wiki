@@ -14,3 +14,6 @@ PuppyCab serves as a free tool for rescues to organize transports and removes th
 
 
 ## Stretch Ideas
+* Trip admin
+  * Admins can see upcoming and current trips
+  * Participants, pets, route, stops planned, other data like fuel usage
