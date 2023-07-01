@@ -18,4 +18,4 @@
   * Completed trips
   * Vehicle info
   * Schedule preferences
-  * Breed experience (akita, gsd, super tiny dogs, young animals)
+  * Special experience (akita, gsd, super tiny dogs, young animals, medication administration, special needs)
