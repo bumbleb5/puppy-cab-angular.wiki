@@ -4,6 +4,7 @@ PuppyCab serves as a free tool for rescues to organize transports and removes th
 
 ## MVP Requirements
 * Railroad volunteer database
+  * Saved in local storage
   * Contact info
   * Location
   * Preferences
@@ -11,6 +12,8 @@ PuppyCab serves as a free tool for rescues to organize transports and removes th
 * Route planning
   * Input origin and destination
   * Return volunteers along route
+* Saved trip management
+  * Trips saved in local storage
 
 
 ## Stretch Ideas
