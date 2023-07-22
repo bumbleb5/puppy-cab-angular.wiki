@@ -20,7 +20,7 @@
   * Schedule preferences
   * Special experience (akita, gsd, super tiny dogs, young animals, medication administration, special needs)
 
-#### Wireframing Strategy
+## Wireframing Strategy
 Figma https://www.figma.com/file/gj1Dys9UFaaVgkAqbUtxuN/PuppyCab-round-2?type=design&node-id=2%3A5&mode=design&t=2149WRbtbTZsQx9J-1
 
 We only get 3 pages for free, so the page strategy as of now is: 
